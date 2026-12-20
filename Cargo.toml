@@ -2,6 +2,14 @@
 name = "vpanel"
 version = "0.1.0"
 edition = "2024"
+description = "Official asynchronous Rust SDK for the vPanel API"
+repository = "https://github.com/VertexHosting/vPanel-rs"
+homepage = "https://vertexapp.net/vpanel"
+license-file = "LICENSE"
+readme = "README.md"
+keywords = ["vpanel", "vertex", "sdk", "hosting"]
+categories = ["api-bindings"]
+include = ["/src/**", "/examples/**", "/README.md", "/LICENSE"]
 
 [dependencies]
 base64 = "0.23"
